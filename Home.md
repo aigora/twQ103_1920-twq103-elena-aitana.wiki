@@ -1,34 +1,35 @@
-Nuestro proyecto consiste en una página web de venta y compra de productos químicos en la que hay dos rutas, por un lado están los clientes y por otro los operadores, que son los encargan de gestionar dicha web, llamada "EtsidiChemistLab". 
-Para comenzar, hemos creado una serie de estructuras las cuales tienen cada una la función de englobar diferentes cosas : 
-* El Registro y dentro de él la estructura TFecha para que el usuario inserte la fecha de nacimiento.
-* El Producto, dentro de la cual se almacenan los mismos, con su nombre, cantidad, y precio.
+Nuestro proyecto consiste en una página web de compra y venta de productos químicos en la que hay dos rutas, por un lado están los clientes y por otro los operadores, que son los que se encargan de gestionar dicha web, llamada "EtsidiChemistLab". 
+Para comenzar, hemos creado una serie de estructuras las cuales tienen cada una la función de englobar diferentes cosas: 
+* El Registro y dentro de él la estructura TFecha para que el usuario inserte la fecha de nacimiento de manera correcta.
+* El TProducto, dentro de la cual se almacenan los mismos, con su nombre, cantidad, y precio.
 Además, hemos considerado necesaria la realización de tres funciones, para el registro de los clientes, los operadores, y en el caso de los primeros, los productos, para que puedan acceder a su compra.
 ![](file:///C:/Users/Gordito!/Desktop/cartas/ALEM%C3%81N%203.jpg)
 
 **FUNCIÓN PRINCIPAL**
 El cuerpo de la función principal (int main) va a contener una serie de variables importantes: 
-1. El tipo de usuario que se sea
-2. La opción ( en cuanto accedemos a la web nos pregunta qué queremos hacer).
-3. Una serie de ficheros, en los que hemos almacenado cada producto en uno diferente con sus correspondientes características (fórmula, concentración, volumen, etc).
-4. Un vector de estructuras denonimado pedido con una dimensión de 5 que define la cantidad en stock de cada producto.
+1. El tipo de usuario que corresponda
+2. La opción (en cuanto accedemos a la web nos pregunta qué queremos hacer).
+3. Una serie de ficheros, en los que hemos almacenado cada producto en uno diferente con sus correspondientes características (fórmula, concentración, volumen, precio, etc).
+4. Un vector de estructuras denonimado pedido con una dimensión de 5 correspondiente a cada producto de la tienda.
 
-Nada más compilar el programa, cuando accedemos a la web, se pregunta qué se desea realizar, y desde qué tipo de usuario se realiza esta operación (si es cliente u operador) requiriendo así una clave de acceso. Una vez que esta haya sido introducida correctamente se procede a seguir en los siguientes pasos de la página web.
+Nada más acceder a la web, se pregunta qué se desea realizar. No da la posibilidad de elegir entre registrarse, consultar el stock y comprar. Si elegimos la primera opción, en el caso de identificarse como operador, se le pedirá una clave de acceso asignada previamente por la empresa. Una vez que esta haya sido introducida correctamente se procede a seguir con los siguientes pasos de la página web. Si elegimos consultar el stock, se nos mostrará el listado de productos disponibles en nuestra tienda y se nos dará la posibilidad de comprarlo, para ello se requerirá resgistro si no se ha hecho previamente. Por último, la opción de compra permite acceder a su venta y nuevamente requerirá previo registro.
 
-A partir de aquí, en nuestro programa hacemos un switch case con las tres opciones mencionadas anteriormente, es decir, registro, acceso, o salida.
+A partir de aquí, en nuestro programa hacemos un switch case con las tres opciones mencionadas anteriormente, es decir, registro, acceso, salida o compra en el caso de acceder como cliente.
 Dentro de cada caso, invocamos a la función correspondiente (las explicadas en la parte superior de esta wiki).
 Si el usuario elige la opción de registro, el main llama a la función regristroCliente o registroOperador (según se haya seleccionado previamente).
-En la primera solicita por teclado los datos personales del cliente, los cuales se van almacenando en un fichero, y cada vez que se cierre y se abra el programa, y un nuevo usuario introduzca sus datos, se guardarán consecutivamente en dicho fichero, denominado "datosdelcliente.txt".
+*En la primera, solicita por teclado los datos personales del cliente, los cuales se van almacenando en un fichero, y cada vez que se cierre y se abra el programa, y un nuevo usuario introduzca sus datos, se guardarán consecutivamente en dicho fichero, denominado "datosdelcliente.txt".*
 De la misma manera, si el registro lo realiza un operador realizará un esquema parecido al anterior.
 Hemos considerado importante en nuestra pequeña empresa introducir el registro del operador, pues consideramos que su identificación y por ende su seguridad es importante para nosotros. Cada trabajador, deberá registrarse cada vez que acceda a la web para tener un control de asistencia y de movimientos por la misma.
-Dentro del registro del operador, ya que este tiene controlar la cantidad de productos, hemos introducido una opcion en la que te permite consultar los productos de esta tienda on-line.
-Estos productos están almacenados cada uno en un fichero, por lo que el operador sabrá qué hay y cuanta cantidad del mismo, para así poder reponer, cambiar, y actualizar los productos de cara al consumidor que visite la web.
-La cantidad del stock está señalizada en la función compraProducto, en la cual si se introduce un pedido determinado, nos indicará de ese pedido (cada uno con sus determinados productos), la cantidad que queda en el stock, y por lo tanto, como dicho anteriormente, facilita el saber si hay que reponer o cambiar algún producto.
-En esta función se introduce una cadena la cual si coincide con el vector de estructuras pedido, comunica si queda stock o si no hay suficiente.
-Cada compuesto tiene un código, si se introduce correctamente nos da información, si no, se repite la cadena has que estas coincidan.
-Los códigos asignados a cada producto son los siguientes:
-AB- Ácido clorhídrico
-BC- Hidróxido de sodio
-CD- Ácido sulfúrico
-DE- Ácido nítrico 
-EF- Ácido fosfórico
+Dentro del registro del operador, ya que este tiene que controlar la cantidad de productos, hemos introducido una opción en la que te permite consultar los productos de esta tienda on-line.
+
+La cantidad del stock está inicializada en el vector de estructuras pedido.
+En la función compraProducto se introduce una cadena correspondiente al código de un producto buscado, la cual si coincide con el vector de estructuras anterior, comunica si queda stock o si no hay suficiente. En el caso de no haber stock suficiente, a parte de comunicarlo, vuelve a solicitar elegir un producto.
+
+Cada compuesto tiene un código, si se introduce correctamente nos da información, si no, se repite la cadena hasta que estas coincidan.
+Los códigos asignados por la empresa a cada producto son los siguientes:
+AB- Ácido Clorhídrico
+BC- Hidróxido de Sodio
+CD- Ácido Sulfúrico
+DE- Ácido Nítrico 
+EF- Ácido Fosfórico
 
