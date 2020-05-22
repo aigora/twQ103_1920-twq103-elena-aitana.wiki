@@ -4,6 +4,8 @@ Para comenzar, hemos creado una serie de estructuras las cuales tienen cada una 
 * El TProducto, dentro de la cual se almacenan los mismos, con su nombre, cantidad, y precio.
 Además, hemos considerado necesaria la realización de tres funciones, para el registro de los clientes, los operadores, y en el caso de los primeros, los productos, para que puedan acceder a su compra.
 
+**FUNCIONES**
+
 `int registroCliente(struct Registro cliente, int dimension)`
 
 `int registroOperador(struct Registro operador, int dimension)`
