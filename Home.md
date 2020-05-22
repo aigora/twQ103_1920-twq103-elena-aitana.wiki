@@ -28,6 +28,7 @@ La cantidad del stock está inicializada en el vector de estructuras pedido.
 En la función compraProducto se introduce una cadena correspondiente al código de un producto buscado, la cual si coincide con el vector de estructuras anterior, comunica si queda stock o si no hay suficiente. En el caso de no haber stock suficiente, a parte de comunicarlo, vuelve a solicitar elegir un producto.
 
 Cada compuesto tiene un código, si se introduce correctamente nos da información, si no, se repite la cadena hasta que estas coincidan.
+
 Los códigos asignados por la empresa a cada producto son los siguientes:
 
 AB- Ácido Clorhídrico
