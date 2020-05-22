@@ -51,3 +51,7 @@ DE- Ácido Nítrico
 
 EF- Ácido Fosfórico
 
+//PRUEBA DE FOTOS
+
+![](https://https://github.com/aigora/twQ103_1920-twq103-elena-aitana/blob/master/Sin%20t%C3%ADtulo.png)
+
