@@ -22,7 +22,10 @@ El cuerpo de la función principal (int main) va a contener una serie de variabl
 
 `struct TProducto pedido[5] = {{"AB", 10, 30}, {"BC", 20, 53}, {"CD", 30, 27}, {"DE", 40, 33}, {"EF", 50, 86}}`
 
-Nada más acceder a la web, se pregunta qué se desea realizar. No da la posibilidad de elegir entre registrarse, consultar el stock y comprar. Si elegimos la primera opción, en el caso de identificarse como operador, se le pedirá una clave de acceso asignada previamente por la empresa. Una vez que esta haya sido introducida correctamente se procede a seguir con los siguientes pasos de la página web. Si elegimos consultar el stock, se nos mostrará el listado de productos disponibles en nuestra tienda y se nos dará la posibilidad de comprarlo, para ello se requerirá resgistro si no se ha hecho previamente. Por último, la opción de compra permite acceder a su venta y nuevamente requerirá previo registro.
+Nada más acceder a la web, se pregunta qué se desea realizar. No da la posibilidad de elegir entre registrarse, consultar el stock y comprar.
+
+
+ Si elegimos la primera opción, en el caso de identificarse como operador, se le pedirá una clave de acceso asignada previamente por la empresa. Una vez que esta haya sido introducida correctamente se procede a seguir con los siguientes pasos de la página web. Si elegimos consultar el stock, se nos mostrará el listado de productos disponibles en nuestra tienda y se nos dará la posibilidad de comprarlo, para ello se requerirá resgistro si no se ha hecho previamente. Por último, la opción de compra permite acceder a su venta y nuevamente requerirá previo registro.
 
 A partir de aquí, en nuestro programa hacemos un switch case con las tres opciones mencionadas anteriormente, es decir, registro, acceso, salida o compra en el caso de acceder como cliente.
 Dentro de cada caso, invocamos a la función correspondiente (las explicadas en la parte superior de esta wiki).
