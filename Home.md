@@ -45,7 +45,7 @@ Si elegimos consultar el Stock, se nos mostrará el listado de productos disponi
 En caso de querer continuar comprando, el usuario podrá indicarlo y proseguir con su compra.
 ![8](https://user-images.githubusercontent.com/48013246/82695588-49aa2380-9c5d-11ea-9dae-b044195f28af.jpg)
 
-Como podemos observar en las imagenes anteriores, la codificación de los distintos productos facilita la ejecución del portal virtual. La cantidad del stock está inicializada en el vector de estructuras pedido.
+Como podemos observar en las imagenes anteriores, la codificación de los distintos productos facilita la ejecución del portal virtual. La cantidad del stock está inicializada en el vector de estructuras pedido anteriormente mostrado.
 
 En la función `compraProducto`se introduce una cadena correspondiente al código de un producto buscado, la cual si coincide con el vector de estructuras anterior, comunica si queda stock o si no hay suficiente. En el caso de no haber stock suficiente, a parte de comunicarlo, vuelve a solicitar elegir un producto.
 
@@ -64,7 +64,7 @@ DE- Ácido Nítrico
 EF- Ácido Fosfórico
 
 
-Por último, la opción de compra permite acceder a su venta y nuevamente requerirá previo registro. A partir de éste momento, se repetirá el proceso descrito anteriormente. El usuario accederá al menú de compra.
+Por último, la opción de compra permite acceder a su venta y nuevamente requerirá previo registro. A partir de este momento, se repetirá el proceso descrito anteriormente. El usuario accederá al menú de compra.
 
 ![5](https://user-images.githubusercontent.com/48013246/82694944-11eeac00-9c5c-11ea-9c73-c9b5acaa0b9b.jpg)
 
@@ -76,8 +76,10 @@ Si el usuario elige la opción de registro, el main llama a la función regristr
 En el caso de ser cliente:
 ![11](https://user-images.githubusercontent.com/48013246/82697620-284b3680-9c61-11ea-8ae0-9019f48d755b.jpg)
 
-En `int registroCliente`, solicita por pantalla los datos personales del cliente, los cuales se van almacenando en un fichero, y cada vez que se cierre y se abra el programa, y un nuevo usuario introduzca sus datos, se guardarán de completa en dicho fichero, denominado "datosdelcliente.txt".
+En `int registroCliente`, solicita por pantalla los datos personales del cliente, los cuales se van almacenando en un fichero, y cada vez que se cierre y se abra el programa, y un nuevo usuario introduzca sus datos, se guardarán de forma completa en dicho fichero, denominado "datosdelcliente.txt".
 
 De la misma manera, si el registro lo realiza un operador realizará un esquema parecido al anterior.
 Hemos considerado importante en nuestra pequeña empresa introducir el registro del operador, pues consideramos que su identificación y por ende su seguridad es importante para nosotros. Cada trabajador, deberá registrarse cada vez que acceda a la web para tener un control de asistencia y de movimientos por la misma.
 Dentro del registro del operador, ya que este tiene que controlar la cantidad de productos, hemos introducido una opción en la que te permite consultar los productos de esta tienda on-line.
+
+Finalmente, mencionar que al final de cada movimiento realizado dentro de nuestra web, se muestra posibilidad de volver al menú principal donde al terminar su actividad en la tienda podrá salir de ella.
