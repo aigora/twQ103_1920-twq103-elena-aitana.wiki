@@ -37,7 +37,7 @@ Una vez introducida y aceptada, se proseguirá a pedir los datos por pantalla de
 
 ![10](https://user-images.githubusercontent.com/48013246/82696158-5f6c1880-9c5e-11ea-93a2-945e67417fea.jpg)
 
-Si elegimos consultar el Stock, se nos mostrará el listado de productos disponibles en nuestra tienda y se nos dará la posibilidad de comprarlo, para ello se requerirá registro si no se ha hecho previamente. A partir de este momento, se accederá a los productos disponibles donde el usuario escogerá el que prefiere para visualizar su descripción. En caso de querer acceder a su compra y observando los códigos pertenecientes a cada uno, indicados por pantalla, se le enviará a la venta donde se le pedirá registrarse para que posteriormente seleccione el producto y la cantidad que desea. Finalmente, se le calculará la factura total.
+Si elegimos consultar el Stock, se nos mostrará el listado de productos disponibles en nuestra tienda y se nos dará la posibilidad de comprarlo en caso de acceder como cliente y para ello se requerirá registro si no se ha hecho previamente. A partir de este momento, se accederá a los productos disponibles donde el usuario escogerá el que prefiere para visualizar su descripción. En caso de querer acceder a su compra y observando los códigos pertenecientes a cada uno, indicados por pantalla, se le enviará a la venta donde se le pedirá registrarse para que posteriormente seleccione el producto y la cantidad que desea. Finalmente, se le calculará la factura total.
 
 ![4](https://user-images.githubusercontent.com/48013246/82694788-d05e0100-9c5b-11ea-9609-32798a837b56.jpg)
 ![6](https://user-images.githubusercontent.com/48013246/82695198-888ba980-9c5c-11ea-951a-c652a9791cae.jpg)
@@ -45,23 +45,8 @@ Si elegimos consultar el Stock, se nos mostrará el listado de productos disponi
 En caso de querer continuar comprando, el usuario podrá indicarlo y proseguir con su compra.
 ![8](https://user-images.githubusercontent.com/48013246/82695588-49aa2380-9c5d-11ea-9dae-b044195f28af.jpg)
 
-Por último, la opción de compra permite acceder a su venta y nuevamente requerirá previo registro. A partir de éste momento, se repetirá el proceso descrito anteriormente. El usuario accederá al menú de compra.
+Como podemos observar en las imagenes anteriores, la codificación de los distintos productos facilita la ejecución del portal virtual. La cantidad del stock está inicializada en el vector de estructuras pedido.
 
-![5](https://user-images.githubusercontent.com/48013246/82694944-11eeac00-9c5c-11ea-9c73-c9b5acaa0b9b.jpg)
-
-A partir de aquí, en nuestro programa hacemos un switch case con las tres opciones mencionadas anteriormente, es decir, registro, acceso, salida o compra en el caso de acceder como cliente.
-Dentro de cada caso, invocamos a la función correspondiente (las explicadas en la parte superior de esta wiki).
-Si el usuario elige la opción de registro, el main llama a la función regristroCliente o registroOperador (según se haya seleccionado previamente). Donde se le pedirá sus datos para guardarlos en el fichero creado.
-
-![10](https://user-images.githubusercontent.com/48013246/82696158-5f6c1880-9c5e-11ea-93a2-945e67417fea.jpg)
-
-En `int registroCliente`, solicita por pantalla los datos personales del cliente, los cuales se van almacenando en un fichero, y cada vez que se cierre y se abra el programa, y un nuevo usuario introduzca sus datos, se guardarán de completa en dicho fichero, denominado "datosdelcliente.txt".
-
-De la misma manera, si el registro lo realiza un operador realizará un esquema parecido al anterior.
-Hemos considerado importante en nuestra pequeña empresa introducir el registro del operador, pues consideramos que su identificación y por ende su seguridad es importante para nosotros. Cada trabajador, deberá registrarse cada vez que acceda a la web para tener un control de asistencia y de movimientos por la misma.
-Dentro del registro del operador, ya que este tiene que controlar la cantidad de productos, hemos introducido una opción en la que te permite consultar los productos de esta tienda on-line.
-
-La cantidad del stock está inicializada en el vector de estructuras pedido.
 En la función `compraProducto`se introduce una cadena correspondiente al código de un producto buscado, la cual si coincide con el vector de estructuras anterior, comunica si queda stock o si no hay suficiente. En el caso de no haber stock suficiente, a parte de comunicarlo, vuelve a solicitar elegir un producto.
 
 Cada compuesto tiene un código, si se introduce correctamente nos da información, si no, se repite la cadena hasta que estas coincidan.
@@ -78,3 +63,21 @@ DE- Ácido Nítrico
 
 EF- Ácido Fosfórico
 
+
+Por último, la opción de compra permite acceder a su venta y nuevamente requerirá previo registro. A partir de éste momento, se repetirá el proceso descrito anteriormente. El usuario accederá al menú de compra.
+
+![5](https://user-images.githubusercontent.com/48013246/82694944-11eeac00-9c5c-11ea-9c73-c9b5acaa0b9b.jpg)
+
+A partir de aquí, en nuestro programa utilizamos un switch case con las tres opciones mencionadas anteriormente, es decir, registro, acceso, salida o compra en el caso de acceder como cliente.
+Dentro de cada caso, invocamos a la función correspondiente (las explicadas en la parte superior de esta wiki).
+Si el usuario elige la opción de registro, el main llama a la función regristroCliente o registroOperador (según se haya seleccionado previamente). Donde se le pedirá sus datos para guardarlos en el fichero creado. Mostrando por pantalla en caso del operador un mensaje tal como el siguiente:
+
+![10](https://user-images.githubusercontent.com/48013246/82696158-5f6c1880-9c5e-11ea-93a2-945e67417fea.jpg)
+En el caso de ser cliente:
+![11](https://user-images.githubusercontent.com/48013246/82697620-284b3680-9c61-11ea-8ae0-9019f48d755b.jpg)
+
+En `int registroCliente`, solicita por pantalla los datos personales del cliente, los cuales se van almacenando en un fichero, y cada vez que se cierre y se abra el programa, y un nuevo usuario introduzca sus datos, se guardarán de completa en dicho fichero, denominado "datosdelcliente.txt".
+
+De la misma manera, si el registro lo realiza un operador realizará un esquema parecido al anterior.
+Hemos considerado importante en nuestra pequeña empresa introducir el registro del operador, pues consideramos que su identificación y por ende su seguridad es importante para nosotros. Cada trabajador, deberá registrarse cada vez que acceda a la web para tener un control de asistencia y de movimientos por la misma.
+Dentro del registro del operador, ya que este tiene que controlar la cantidad de productos, hemos introducido una opción en la que te permite consultar los productos de esta tienda on-line.
