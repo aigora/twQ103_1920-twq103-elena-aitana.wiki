@@ -37,7 +37,7 @@ Una vez introducida y aceptada, se proseguirá a pedir los datos por pantalla de
 
 ![10](https://user-images.githubusercontent.com/48013246/82696158-5f6c1880-9c5e-11ea-93a2-945e67417fea.jpg)
 
-Si elegimos consultar el Stock, se nos mostrará el listado de productos disponibles en nuestra tienda y se nos dará la posibilidad de comprarlo, para ello se requerirá registro si no se ha hecho previamente. A partir de este momento, se accederá a los productos disponibles donde el usuario escogerá el que prefiere. Una vez seleccionado el producto y la cantidad que desea se imprimirá la factura total.
+Si elegimos consultar el Stock, se nos mostrará el listado de productos disponibles en nuestra tienda y se nos dará la posibilidad de comprarlo, para ello se requerirá registro si no se ha hecho previamente. A partir de este momento, se accederá a los productos disponibles donde el usuario escogerá el que prefiere para visualizar su descripción. En caso de querer acceder a su compra y observando los códigos pertenecientes a cada uno, indicados por pantalla, se le enviará a la venta donde se le pedirá registrarse para que posteriormente seleccione el producto y la cantidad que desea. Finalmente, se le calculará la factura total.
 
 ![4](https://user-images.githubusercontent.com/48013246/82694788-d05e0100-9c5b-11ea-9609-32798a837b56.jpg)
 ![6](https://user-images.githubusercontent.com/48013246/82695198-888ba980-9c5c-11ea-951a-c652a9791cae.jpg)
