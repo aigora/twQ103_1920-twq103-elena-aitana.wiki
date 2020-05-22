@@ -3,6 +3,13 @@ Para comenzar, hemos creado una serie de estructuras las cuales tienen cada una 
 * El Registro y dentro de él la estructura TFecha para que el usuario inserte la fecha de nacimiento de manera correcta.
 * El TProducto, dentro de la cual se almacenan los mismos, con su nombre, cantidad, y precio.
 Además, hemos considerado necesaria la realización de tres funciones, para el registro de los clientes, los operadores, y en el caso de los primeros, los productos, para que puedan acceder a su compra.
+
+`int registroCliente(struct Registro cliente, int dimension)`
+
+`int registroOperador(struct Registro operador, int dimension)`
+
+`int compraProducto (struct TProducto pedido[], int dimension)`
+
 ![](file:///C:/Users/Gordito!/Desktop/cartas/ALEM%C3%81N%203.jpg)
 
 **FUNCIÓN PRINCIPAL**
