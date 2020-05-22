@@ -29,6 +29,7 @@ En la función compraProducto se introduce una cadena correspondiente al código
 
 Cada compuesto tiene un código, si se introduce correctamente nos da información, si no, se repite la cadena hasta que estas coincidan.
 Los códigos asignados por la empresa a cada producto son los siguientes:
+
 AB- Ácido Clorhídrico
 
 BC- Hidróxido de Sodio
