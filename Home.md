@@ -12,14 +12,15 @@ Además, hemos considerado necesaria la realización de tres funciones, para el 
 
 `int compraProducto (struct TProducto pedido[], int dimension)`
 
-![](file:///C:/Users/Gordito!/Desktop/cartas/ALEM%C3%81N%203.jpg)
 
 **FUNCIÓN PRINCIPAL**
 El cuerpo de la función principal (int main) va a contener una serie de variables importantes: 
 1. El tipo de usuario que corresponda
 2. La opción (en cuanto accedemos a la web nos pregunta qué queremos hacer).
 3. Una serie de ficheros, en los que hemos almacenado cada producto en uno diferente con sus correspondientes características (fórmula, concentración, volumen, precio, etc).
-4. Un vector de estructuras denonimado pedido con una dimensión de 5 correspondiente a cada producto de la tienda.
+4. Un vector de estructuras denonimado pedido con una dimensión de 5 correspondiente a cada producto de la tienda, declarado así: 
+
+`struct TProducto pedido[5] = {{"AB", 10, 30}, {"BC", 20, 53}, {"CD", 30, 27}, {"DE", 40, 33}, {"EF", 50, 86}}`
 
 Nada más acceder a la web, se pregunta qué se desea realizar. No da la posibilidad de elegir entre registrarse, consultar el stock y comprar. Si elegimos la primera opción, en el caso de identificarse como operador, se le pedirá una clave de acceso asignada previamente por la empresa. Una vez que esta haya sido introducida correctamente se procede a seguir con los siguientes pasos de la página web. Si elegimos consultar el stock, se nos mostrará el listado de productos disponibles en nuestra tienda y se nos dará la posibilidad de comprarlo, para ello se requerirá resgistro si no se ha hecho previamente. Por último, la opción de compra permite acceder a su venta y nuevamente requerirá previo registro.
 
