@@ -29,10 +29,12 @@ Nada más acceder a la web, se le pregunta al usuario que desea realizar. Les da
 
 ![2](https://user-images.githubusercontent.com/48013246/82694623-7cebb300-9c5b-11ea-8577-a48856d72ff9.jpg)
 
-Si elegimos la primera opción, nos pedirá identificarnos como operador o cliente. En el caso de identificarse como operador, se le pedirá una clave de acceso asignada previamente por la empresa. Una vez que esta haya sido introducida correctamente se procede a seguir con los siguientes pasos de la página web. En caso de introducirla incorrectamente, se le pedirá nuevamente.
+Si elegimos la primera opción, nos pedirá identificarnos como operador o cliente. En el caso de identificarse como operador, se le pedirá una clave de acceso asignada previamente por la empresa. Una vez que esta haya sido introducida correctamente se procede a seguir con los siguientes pasos de la página web. En caso de introducirla incorrectamente, se le pedirá nuevamente. 
 
 ![3](https://user-images.githubusercontent.com/48013246/82694645-870db180-9c5b-11ea-8120-21ed816a51ab.jpg)
 ![9](https://user-images.githubusercontent.com/48013246/82696116-4cf1df00-9c5e-11ea-9218-80b40921ee8d.jpg)
+Una vez introducida y aceptada, se proseguirá a pedir los datos por pantalla del operador para su registro en el fichero asignado.
+
 ![10](https://user-images.githubusercontent.com/48013246/82696158-5f6c1880-9c5e-11ea-93a2-945e67417fea.jpg)
 
 Si elegimos consultar el Stock, se nos mostrará el listado de productos disponibles en nuestra tienda y se nos dará la posibilidad de comprarlo, para ello se requerirá registro si no se ha hecho previamente. A partir de este momento, se accederá a los productos disponibles donde el usuario escogerá el que prefiere. Una vez seleccionado el producto y la cantidad que desea se imprimirá la factura total.
