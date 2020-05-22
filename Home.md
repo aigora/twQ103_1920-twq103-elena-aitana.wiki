@@ -27,7 +27,7 @@ A partir de aquí, en nuestro programa hacemos un switch case con las tres opcio
 Dentro de cada caso, invocamos a la función correspondiente (las explicadas en la parte superior de esta wiki).
 Si el usuario elige la opción de registro, el main llama a la función regristroCliente o registroOperador (según se haya seleccionado previamente).
 
-*En la primera, solicita por teclado los datos personales del cliente, los cuales se van almacenando en un fichero, y cada vez que se cierre y se abra el programa, y un nuevo usuario introduzca sus datos, se guardarán consecutivamente en dicho fichero, denominado "datosdelcliente.txt".*
+//REVISAR ESTE TEXTO, NO HEMOS CONSEGUIDO QUE SE AÑADAN NUEVOS CLIENTES//*En `int registroCliente`, solicita por teclado los datos personales del cliente, los cuales se van almacenando en un fichero, y cada vez que se cierre y se abra el programa, y un nuevo usuario introduzca sus datos, se guardarán consecutivamente en dicho fichero, denominado "datosdelcliente.txt".*
 
 De la misma manera, si el registro lo realiza un operador realizará un esquema parecido al anterior.
 Hemos considerado importante en nuestra pequeña empresa introducir el registro del operador, pues consideramos que su identificación y por ende su seguridad es importante para nosotros. Cada trabajador, deberá registrarse cada vez que acceda a la web para tener un control de asistencia y de movimientos por la misma.
